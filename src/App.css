@@ -1,0 +1,47 @@
+/* src/App.module.css */
+
+.appContainer {
+    /* Контейнер приложения: центрирование и фон */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    background-color: #f7f7f7; /* Светлый фон */
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.appHeader {
+    /* Стили заголовка */
+    padding: 20px;
+    background-color: #333333;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.appHeader h1 {
+    margin: 0 0 5px 0;
+}
+
+.appHeader p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.mainContent {
+    /* Основное содержимое: центрирование компонента CatImage */
+    flex-grow: 1; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    padding: 20px;
+}
+
+.appFooter {
+    /* Стиль подвала */
+    padding: 10px;
+    background-color: #4a4a4a;
+    color: #cccccc;
+    text-align: center;
+    font-size: 0.8em;
+}

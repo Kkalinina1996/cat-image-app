@@ -1,0 +1,79 @@
+.container {
+    /* Контейнер компонента */
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 25px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.title {
+    /* Заголовок */
+    color: #4a4a4a;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+    border-bottom: 2px solid #ffcc66;
+    padding-bottom: 10px;
+}
+
+.image {
+    /* Стиль изображения */
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.button {
+    /* Стиль кнопки */
+    padding: 12px 25px;
+    background-color: #ff9900; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.1s;
+    width: 100%;
+}
+
+.button:hover:not(:disabled) {
+    /* Эффект при наведении */
+    background-color: #e68a00;
+    box-shadow: 0 4px 10px rgba(255, 153, 0, 0.4);
+}
+
+.button:active:not(:disabled) {
+    /* Эффект при нажатии */
+    transform: scale(0.98);
+}
+
+.button:disabled {
+    /* Стиль отключенной кнопки */
+    background-color: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.loading {
+    /* Стиль сообщения о загрузке */
+    color: #007bff;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.error {
+    /* Стиль сообщения об ошибке */
+    color: #dc3545;
+    font-weight: bold;
+    margin: 20px 0;
+}
